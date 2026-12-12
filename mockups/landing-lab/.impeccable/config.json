@@ -11,6 +11,24 @@
         ],
         "createdAt": "2026-12-12T03:43:17.627Z",
         "reason": "Design system mandates engraved gold text gradient (--gold-text) for headings and grade seals; it's the material, not decoration"
+      },
+      {
+        "rule": "overused-font",
+        "value": "Inter",
+        "files": [
+          "src/index.css"
+        ],
+        "createdAt": "2026-12-12T04:03:44.609Z",
+        "reason": "Design system mandates Inter (body) and Geist Mono (tabular numbers); fonts are self-hosted from the live site"
+      },
+      {
+        "rule": "overused-font",
+        "value": "Geist Mono",
+        "files": [
+          "src/index.css"
+        ],
+        "createdAt": "2026-12-12T04:03:44.609Z",
+        "reason": "Design system mandates Inter (body) and Geist Mono (tabular numbers); fonts are self-hosted from the live site"
       }
     ]
   }
