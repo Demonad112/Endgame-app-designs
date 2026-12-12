@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/styles/landing.css"
+        ],
+        "createdAt": "2026-12-12T03:43:17.627Z",
+        "reason": "Design system mandates engraved gold text gradient (--gold-text) for headings and grade seals; it's the material, not decoration"
+      }
+    ]
+  }
+}
