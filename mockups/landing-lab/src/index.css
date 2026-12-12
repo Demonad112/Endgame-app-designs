@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Self-hosted fonts: the same latin subsets the live site ships (site/_next/static/media). */
+@font-face { font-family: "EB Garamond"; src: url("data-url:./fonts/garamond.woff2") format("woff2"); font-weight: 400 800; font-display: block; }
+@font-face { font-family: "Inter"; src: url("data-url:./fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "Geist Mono"; src: url("data-url:./fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+/* Trial only (toolbar: Title face). Not part of the design system. */
+@font-face { font-family: "Cinzel"; src: url("data-url:./fonts/cinzel.woff2") format("woff2"); font-weight: 700; font-display: block; }
+
+/* shadcn vars, dark, for the review toolbar only */
+@layer base {
+  :root {
+    --background: 240 8% 4%;
+    --foreground: 40 33% 93%;
+    --card: 240 7% 6%;
+    --card-foreground: 40 33% 93%;
+    --popover: 240 7% 8%;
+    --popover-foreground: 40 33% 93%;
+    --primary: 42 75% 57%;
+    --primary-foreground: 36 74% 6%;
+    --secondary: 250 6% 12%;
+    --secondary-foreground: 40 33% 93%;
+    --muted: 250 6% 12%;
+    --muted-foreground: 37 6% 60%;
+    --accent: 250 6% 14%;
+    --accent-foreground: 40 33% 93%;
+    --destructive: 0 72% 65%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 252 6% 16%;
+    --input: 252 6% 16%;
+    --ring: 42 75% 57%;
+    --radius: 0rem;
+  }
+  * { border-radius: 0 !important; }
+  html, body { background: #050506; }
+}
