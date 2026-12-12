@@ -20,7 +20,7 @@ Redesign the PoE2 Companion landing page so it looks like a premium, crafted gam
 | Design system | https://claude.ai/artifact/Br4dRWWZjVDKYkiK7TUJdz (slug `57d51130-ae9d-41f7-8535-b26baef6d75d`): README + tokens.json |
 | Repo | `Demonad112/Endgame-app-designs` (the static site snapshot is in `site/`) |
 | Branch | `claude/exciting-turing-pnu900` |
-| Draft PR | see the PR opened from this branch (link in the session summary; `gh api repos/Demonad112/Endgame-app-designs/pulls?head=Demonad112:claude/exciting-turing-pnu900`) |
+| Draft PR | https://github.com/Demonad112/Endgame-app-designs/pull/17 (draft: never merge or mark ready) |
 | Approved plan (v2) | the "Plan" section below summarises it; the original is in the previous session's plan file |
 | Repo skills to load | `ui-depth-and-wow`, `ui-design-critique-loop`, `ui-type-and-space`, `site-ui-rules`, `site-verify-ship`; also `web-artifacts-builder`, `dataviz`, `interaction-design`, `accessibility-audit` |
 
